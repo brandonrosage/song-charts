@@ -1725,7 +1725,7 @@
   Recording: https://www.youtube.com/watch?v=VraP3BdFQds
   Date added: 12/1/2025
   Feel: 4/4 shuffle
-  Share in charts: 'FALSE'
+  Share in charts: 'TRUE'
 - Name: Blue Days, Black Nights
   Key: A
   Chart: |-
@@ -5623,6 +5623,56 @@
   Date added: ''
   Feel: Boogie
   Share in charts: 'TRUE'
+- Name: How Sweet It Is
+  Key: C
+  Chart: |
+    [Int]
+    1 1 1 1
+    1 1 1 1*
+
+    [Solo]
+    2- 5 1 1
+    2- 5 1 1
+
+    ||:
+    [V]
+    2- 5 1 1
+    2- 5 1 1
+
+    [V]
+    2- 5 1 1
+    2- 5 1 1
+
+    [Ch]
+    4 4- 1 1
+    4 4- 5 5*
+
+    [V]
+    2- 5 1 1
+    2- 5 1 1
+    :|| play 3 times
+
+    [Out]
+  Lyrics: |-
+    [V]
+    How sweet it is to be in love, it's like an answer to a prayer
+    How sweet it is to share a heart and feel the thrill is there
+
+    [V]
+    How sweet it is to live in dreams, and find you're dancing on a star
+    When you're in love you live in dreams, no matter who you are
+
+    [Ch]
+    How sweet it is to hear a robin sing
+    Especially when it isn't even spring
+
+    [V]
+    How sweet it is to know such bliss, the magic of a wedding kiss
+    To have the things that are hers and his, how sweet it is
+  Recording: https://youtu.be/aq0Av9MuJ8I?si=EpS6jAA-JLdsGh-E
+  Date added: 12/14/2026
+  Feel: Rhumba
+  Share in charts: 'TRUE'
 - Name: I Always Get Lucky With You
   Key: B
   Chart: |-
@@ -6482,7 +6532,7 @@
 - Name: I'll Be Home for Christmas
   Key: Bb
   Chart: |-
-    **slow 4/4 shuffle**
+    **rhumba**
 
     [Intro]
     2 5 1 1
@@ -6490,13 +6540,13 @@
     [A]
     1 1dim 5 5
     1 1 4 4
-    4 5 1 6m
+    4 5 1 6-
     2 2 5 5
 
     [B]
     1 1dim 5 5
     1 1 4 4
-    4 4m 1 6m
+    4 4- 1 6-
     2 5 1 1
   Lyrics: |-
     [Intro]
@@ -6515,7 +6565,7 @@
   Recording: https://www.youtube.com/watch?v=xtGt4Ypwj5s
   Date added: ''
   Feel: ''
-  Share in charts: 'FALSE'
+  Share in charts: 'TRUE'
 - Name: I'll Break Out Again Tonight
   Key: C
   Chart: |-
@@ -7709,7 +7759,7 @@
   Recording: https://www.youtube.com/watch?v=4EBibUkua_U
   Date added: ''
   Feel: 2/4 Western swing
-  Share in charts: 'FALSE'
+  Share in charts: 'TRUE'
 - Name: Jukebox Charlie
   Key: Bb
   Chart: |-
@@ -11341,7 +11391,7 @@
   Recording: https://www.youtube.com/watch?v=g7QPZti18Dk
   Date added: 12/1/2025
   Feel: ''
-  Share in charts: 'FALSE'
+  Share in charts: 'TRUE'
 - Name: Roly Poly
   Key: Ab
   Chart: |-
@@ -11796,7 +11846,7 @@
   Recording: https://www.youtube.com/watch?v=Ae7CtryWCkc
   Date added: ''
   Feel: Blues shuffle
-  Share in charts: 'FALSE'
+  Share in charts: 'TRUE'
 - Name: Santa Claus is Comin' (In a Boogie Woogie Choo Choo Train)
   Key: A
   Chart: |
@@ -12850,7 +12900,7 @@
   Share in charts: 'FALSE'
 - Name: Spanish Eyes
   Key: G
-  Chart: |+
+  Chart: |-
     [Int]
     5 5 1 1
 
@@ -12863,8 +12913,8 @@
     [Ch]
     1 1 1 1
     1 1 4 4
-    4- 4- 1 1
-    5 5 1 1
+    4- 4- 1 6-
+    2- 5 1 1
 
     [Solo]
     1 1 1 1
@@ -12872,14 +12922,19 @@
     5 5 5 5
     5 5 1 1
 
+    1 1 1 1
+    1 1 4 4
+    4- 4- 1 6-
+    2- 5 1 1
+
     [Ch]
     1 1 1 1
     1 1 4 4
-    4- 4- 1 1
-    5 5 1 1
+    4- 4- 1 6-
+    2- 5 1 6-
 
-    [Tag]
-
+    [Out]
+    2- 5 1 1
   Lyrics: |-
     [Int]
 
@@ -16226,7 +16281,7 @@
   Recording: https://www.youtube.com/watch?v=dwo6VFNR6Ko
   Date added: ''
   Feel: laid-back Western swing feel
-  Share in charts: 'FALSE'
+  Share in charts: 'TRUE'
 - Name: Why Me
   Key: D
   Chart: |-
